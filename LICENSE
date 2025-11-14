@@ -1,0 +1,48 @@
+MIT License
+
+Copyright (c) 2024 Pegasus Remote Administration Tool Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+IMPORTANT LEGAL NOTICE:
+
+This software is designed exclusively for legitimate remote administration 
+purposes with proper authorization. Users of this software must:
+
+1. Obtain explicit written permission before installing on any system
+2. Ensure end-users provide informed consent
+3. Comply with all applicable laws including GDPR, CCPA, CFAA, and local 
+   privacy regulations
+4. Use the software transparently with visible indicators to end-users
+5. Maintain complete audit trails of all activities
+
+PROHIBITED USES:
+
+- Unauthorized access to computer systems
+- Surveillance without explicit user consent
+- Data theft or unauthorized exfiltration
+- Circumventing security measures without authorization
+- Any use that violates applicable laws or regulations
+
+The developers and contributors of this software disclaim all responsibility 
+for misuse. Users assume full legal responsibility for their use of this 
+software and must ensure compliance with all applicable laws in their 
+jurisdiction.
