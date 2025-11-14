@@ -154,6 +154,32 @@ This tool is designed **exclusively** for legitimate remote administration with 
 
 If you discover a security vulnerability, please email: security@pegasus-admin.example.com
 
+## 👨‍💻 Author
+
+**Lettu Kes dr. Muhammad Sobri Maulana, S.Kom, CEH, OSCP, OSCE**
+
+- 🐙 GitHub: [github.com/sobri3195](https://github.com/sobri3195)
+- 📧 Email: muhammadsobrimaulana31@gmail.com
+- 🌐 Website: [muhammadsobrimaulana.netlify.app](https://muhammadsobrimaulana.netlify.app)
+- 🌐 Portfolio: [muhammad-sobri-maulana-kvr6a.sevalla.page](https://muhammad-sobri-maulana-kvr6a.sevalla.page/)
+
+### 🔗 Social Media
+
+- 📺 YouTube: [@muhammadsobrimaulana6013](https://www.youtube.com/@muhammadsobrimaulana6013)
+- 🎵 TikTok: [@dr.sobri](https://www.tiktok.com/@dr.sobri)
+- 💬 Telegram: [winlin_exploit](https://t.me/winlin_exploit)
+- 💬 WhatsApp Group: [Join Group](https://chat.whatsapp.com/B8nwRZOBMo64GjTwdXV8Bl)
+
+### 💰 Support & Donation
+
+If you find this project useful, consider supporting the development:
+
+- 💳 Lynk.id: [muhsobrimaulana](https://lynk.id/muhsobrimaulana)
+- ☕ Trakteer: [g9mkave5gauns962u07t](https://trakteer.id/g9mkave5gauns962u07t)
+- 🛒 Gumroad: [maulanasobri.gumroad.com](https://maulanasobri.gumroad.com/)
+- 🎨 Karya Karsa: [muhammadsobrimaulana](https://karyakarsa.com/muhammadsobrimaulana)
+- 💵 Nyawer: [MuhammadSobriMaulana](https://nyawer.co/MuhammadSobriMaulana)
+
 ## 📝 License
 
 MIT License - See [LICENSE](LICENSE) file for details
