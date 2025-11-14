@@ -1,0 +1,151 @@
+# Pegasus Remote Administration Tool - Server Configuration
+
+server:
+  host: "0.0.0.0"
+  port: 8443
+  workers: 4
+  reload: false
+  
+security:
+  # Encryption settings
+  tls_version: "TLSv1.3"
+  cipher_suite: "TLS_AES_256_GCM_SHA384"
+  
+  # Session settings
+  session_timeout: 900  # 15 minutes in seconds
+  max_sessions_per_user: 3
+  
+  # MFA settings
+  mfa_required: true
+  mfa_issuer: "Pegasus Admin"
+  
+  # Rate limiting
+  rate_limit_enabled: true
+  max_requests_per_minute: 60
+  
+  # JWT settings
+  jwt_algorithm: "RS256"
+  jwt_expiration: 3600  # 1 hour
+  refresh_token_expiration: 86400  # 24 hours
+
+database:
+  type: "postgresql"
+  host: "localhost"
+  port: 5432
+  name: "pegasus_admin"
+  user: "pegasus"
+  password: "${DB_PASSWORD}"  # Use environment variable
+  pool_size: 20
+  max_overflow: 10
+
+redis:
+  host: "localhost"
+  port: 6379
+  db: 0
+  password: "${REDIS_PASSWORD}"
+  session_prefix: "pegasus:session:"
+  cache_ttl: 3600
+
+audit:
+  enabled: true
+  log_level: "INFO"
+  log_path: "./logs/audit"
+  retention_days: 365
+  hash_algorithm: "SHA256"
+  integrity_check: true
+
+agent:
+  # Agent connection settings
+  heartbeat_interval: 30  # seconds
+  connection_timeout: 60
+  max_reconnect_attempts: 5
+  
+  # File transfer limits
+  max_file_size: 104857600  # 100MB in bytes
+  allowed_paths:
+    - "~/Documents"
+    - "~/Downloads"
+    - "/tmp/pegasus"
+  
+  # Antivirus scanning
+  antivirus_enabled: true
+  antivirus_engine: "clamav"
+  
+  # Command whitelist
+  allowed_commands:
+    - "systemctl restart"
+    - "service restart"
+    - "ipconfig"
+    - "ifconfig"
+    - "ping"
+    - "traceroute"
+    - "netstat"
+  
+privacy:
+  # Privacy shield settings
+  auto_blur_enabled: true
+  sensitive_apps:
+    - "chrome.exe"
+    - "firefox.exe"
+    - "keepass.exe"
+    - "1password.exe"
+    - "banking"
+  
+  # Data detection
+  pii_detection: true
+  pii_patterns:
+    - "credit_card"
+    - "ssn"
+    - "id_card"
+  
+  # Clipboard control
+  clipboard_blocking: true
+  
+  # Session cleanup
+  auto_cleanup: true
+
+notifications:
+  # Email notifications
+  smtp_enabled: true
+  smtp_host: "smtp.example.com"
+  smtp_port: 587
+  smtp_user: "${SMTP_USER}"
+  smtp_password: "${SMTP_PASSWORD}"
+  from_email: "admin@pegasus-admin.example.com"
+  
+  # Real-time notifications
+  websocket_enabled: true
+  notification_types:
+    - "connection"
+    - "disconnection"
+    - "file_transfer"
+    - "command_execution"
+    - "privacy_alert"
+
+compliance:
+  gdpr_enabled: true
+  ccpa_enabled: true
+  data_retention_days: 90
+  audit_report_format: "PDF"
+  allow_data_export: true
+  allow_data_deletion: true
+
+backup:
+  enabled: true
+  encryption: "AES256"
+  schedule: "0 2 * * *"  # Daily at 2 AM
+  retention: 30  # days
+  verify_integrity: true
+
+monitoring:
+  prometheus_enabled: true
+  prometheus_port: 9090
+  health_check_interval: 60
+  
+logging:
+  level: "INFO"
+  format: "json"
+  output: "file"
+  path: "./logs/server"
+  max_size: "100MB"
+  max_files: 10
